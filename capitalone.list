@@ -2,27 +2,16 @@
 # UPDATED: 2025-11-02
 
 # Domain rules
-DOMAIN-SUFFIX,capitalone.com,capitalone
-DOMAIN,developer.capitalone.com,capitalone
-DOMAIN,api.capitalone.com,capitalone
-DOMAIN,api-sandbox.capitalone.com,capitalone
-DOMAIN,myaccounts.capitalone.com,capitalone
-DOMAIN,creditwise.capitalone.com,capitalone
-DOMAIN-SUFFIX,capitalone,capitalone
-
-# UK sandbox / OpenBanking
-DOMAIN,auth-ui-obsbox.capitalone.co.uk,capitalone
-DOMAIN,api-obsbox.capitalone.co.uk,capitalone
-
-# Known Capital One IP ranges
-IP-CIDR,204.63.49.0/24,capitalone,no-resolve
-IP-CIDR,199.244.217.0/24,capitalone,no-resolve
-IP-CIDR,204.63.40.0/24,capitalone,no-resolve
-
-# ASN references (Capital One)
-IP-ASN,19769,capitalone
-IP-ASN,16419,capitalone
-IP-ASN,16660,capitalone
-IP-ASN,23551,capitalone
-IP-ASN,395615,capitalone
-IP-ASN,395609,capitalone
+DOMAIN-SUFFIX,capitalone.com
+DOMAIN-SUFFIX,capitaloneshopping.com
+DOMAIN-SUFFIX,ivaws.com
+DOMAIN-SUFFIX,capitalonegslbex.com
+DOMAIN-SUFFIX,capitalone360.com
+DOMAIN-SUFFIX,capitalone.co.uk
+DOMAIN-SUFFIX,capitaloneoffers.com
+DOMAIN,developer.capitalone.com
+DOMAIN,api.capitalone.com
+DOMAIN,api-sandbox.capitalone.com
+DOMAIN,myaccounts.capitalone.com
+DOMAIN,creditwise.capitalone.com
+DOMAIN-KEYWORD,capitalone
